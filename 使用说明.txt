@@ -1,0 +1,24 @@
+Voice Chat 语音AI助手
+
+=== 直接使用 ===
+双击 VoiceChat.exe 即可运行。
+首次启动会弹出设置窗口，填入 DeepSeek API Key。
+API Key 申请: https://platform.deepseek.com/
+
+=== 首次启动 ===
+1. 会自动下载语音识别模型 (medium ~1.5GB)，请耐心等待
+2. 填入 DeepSeek API Key
+3. 音频标签页测试麦克风
+
+=== 语音控制 ===
+说以下指令可直接控制：
+"暂停" / "继续" / "退出" / "重置" / "设置" / "打断"
+
+=== 从源码运行 ===
+pip install -r requirements.txt
+set PYTHONPATH=.
+python launcher.py
+
+=== 重新打包exe ===
+pip install pyinstaller
+pyinstaller --onefile --windowed --name "VoiceChat" --paths "." launcher.py

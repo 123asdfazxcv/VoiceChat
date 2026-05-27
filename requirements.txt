@@ -1,0 +1,17 @@
+faster-whisper>=1.0
+sounddevice>=0.4
+edge-tts>=6.1
+scipy>=1.11
+speechrecognition>=3.10
+pyperclip>=1.8
+numpy>=1.24
+imageio-ffmpeg>=0.5
+soundfile>=0.12
+webrtcvad>=2.0
+PyQt6>=6.5
+anthropic>=0.30
+openai>=1.0
+pyttsx3>=2.90
+piper-tts>=1.4
+pywin32>=300
+requests>=2.28

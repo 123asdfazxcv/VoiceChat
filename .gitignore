@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+# Executable
+*.exe
+*.zip
+
+# Node
+netease_api/node_modules/
+netease_api/package-lock.json
+
+# IDE / Editor
+.vscode/
+.idea/
+.claude/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Config with secrets
+.env
+*.local.json
